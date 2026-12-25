@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#101820">
+    <title>Rabbitsearch — prywatne wyszukiwanie</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, sans-serif;
+        background: #101820;
+        color: #f1f5f9;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+      }
+
+      main {
+        width: min(100%, 38rem);
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.5rem, 10vw, 4.5rem);
+        letter-spacing: -0.06em;
+      }
+
+      h1 span {
+        color: #65d6ad;
+      }
+
+      .tagline {
+        margin: 0.75rem 0 2rem;
+        color: #b6c2cf;
+      }
+
+      form {
+        display: flex;
+        gap: 0.65rem;
+      }
+
+      input,
+      button {
+        min-height: 3.25rem;
+        border: 1px solid #42515f;
+        border-radius: 0.65rem;
+        font: inherit;
+      }
+
+      input {
+        flex: 1;
+        min-width: 0;
+        padding: 0 1rem;
+        background: #1b2732;
+        color: inherit;
+      }
+
+      input:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #65d6ad;
+        outline-offset: 2px;
+      }
+
+      button {
+        padding: 0 1.15rem;
+        border-color: #65d6ad;
+        background: #65d6ad;
+        color: #101820;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .privacy-note {
+        margin: 1rem 0 0;
+        color: #b6c2cf;
+        font-size: 0.875rem;
+        line-height: 1.6;
+      }
+
+      @media (max-width: 26rem) {
+        form {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Rabbit<span>search</span></h1>
+      <p class="tagline">Szukaj w sieci. Bez zbędnych skryptów.</p>
+      <form action="https://www.startpage.com/sp/search" method="get" referrerpolicy="no-referrer">
+        <input
+          id="query"
+          name="query"
+          type="search"
+          aria-label="Szukana fraza"
+          placeholder="Czego szukasz?"
+          autocomplete="off"
+          required
+        >
+        <button type="submit">Szukaj</button>
+      </form>
+      <p class="privacy-note">
+        Zapytanie zostanie wysłane bezpośrednio do Startpage. Startpage otrzyma
+        Twoje zapytanie i adres IP; sprawdź jego politykę prywatności, aby
+        dowiedzieć się, jak przetwarza te dane. Rabbitsearch nie osadza
+        zewnętrznych skryptów ani analityki.
+      </p>
+    </main>
+  </body>
+</html>
